@@ -12,7 +12,8 @@ ENDCLASS.
 
 
 
-CLASS zcl_d400_04_09local_class2 IMPLEMENTATION.
+CLASS ZCL_D400_04_09LOCAL_CLASS2 IMPLEMENTATION.
+
 
   METHOD if_oo_adt_classrun~main.
     lcl_connection=>conn_counter = 5.
@@ -51,4 +52,3 @@ CLASS zcl_d400_04_09local_class2 IMPLEMENTATION.
 
   ENDMETHOD.
 ENDCLASS.
-

@@ -10,10 +10,11 @@ CLASS zcl_d400_04_02helloworld DEFINITION
 ENDCLASS.
 
 
-CLASS zcl_d400_04_02helloworld IMPLEMENTATION.
+
+CLASS ZCL_D400_04_02HELLOWORLD IMPLEMENTATION.
+
 
   METHOD if_oo_adt_classrun~main.
     out->write( 'Hello World!' ).
   ENDMETHOD.
-
 ENDCLASS.

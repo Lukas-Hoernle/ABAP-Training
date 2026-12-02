@@ -4,7 +4,11 @@ CLASS zcl_ft04_fill_postcodes DEFINITION
     INTERFACES if_oo_adt_classrun.
 ENDCLASS.
 
-CLASS zcl_ft04_fill_postcodes IMPLEMENTATION.
+
+
+CLASS ZCL_FT04_FILL_POSTCODES IMPLEMENTATION.
+
+
   METHOD if_oo_adt_classrun~main.
     DATA lt_post TYPE STANDARD TABLE OF zft04_postcodes WITH DEFAULT KEY.
 
